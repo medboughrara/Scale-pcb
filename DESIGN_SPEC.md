@@ -1,4 +1,4 @@
-# Chicken Scale PCB: Design Specification and Power Report (rev 5, updated to the built board)
+# Scale-pcb: Design Specification and Power Report (rev 5, updated to the built board)
 
 Battery-powered Wi-Fi/MQTT scale for weighing chickens on a farm. 2 strain load cells, user's LG HG2 18650 cell, >= 40 days continuous.
 **[DS]** = read from the manufacturer datasheet. **[EST]** = engineering estimate, to be measured on the prototype.

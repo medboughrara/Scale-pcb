@@ -1,10 +1,10 @@
-# Chicken Scale PCB
+# Scale-pcb
 
 Battery-powered Wi-Fi scale that weighs chickens as they step on and off a platform, and sends the weights by MQTT. It reads two load cells and runs from one LG HG2 18650 cell.
 
 ![Top side of the board](docs/board.png)
 
-> **Status: Rev A, not built yet.** The design passes ERC, DRC and an independent check of the fabrication files, but no board has been made or measured. Battery life, sleep current and reversed-battery protection are calculated. There is no firmware yet.
+> **Status: Rev A, not built yet.** The board itself is printed "CHICKEN SCALE REV A". The design passes ERC, DRC and an independent check of the fabrication files, but no board has been made or measured. Battery life, sleep current and reversed-battery protection are calculated. There is no firmware yet.
 
 ## Main data
 
@@ -34,7 +34,7 @@ Battery-powered Wi-Fi scale that weighs chickens as they step on and off a platf
 
 | Path | Contents |
 |:--|:--|
-| [Chicken_Scale_Datasheet.pdf](Chicken_Scale_Datasheet.pdf) | Datasheet: pinouts, wiring, mounting, calibration, firmware reference, parts list, schematics |
+| [Scale-pcb_Datasheet.pdf](Scale-pcb_Datasheet.pdf) | Datasheet: pinouts, wiring, mounting, calibration, firmware reference, parts list, schematics |
 | [DESIGN_SPEC.md](DESIGN_SPEC.md) | Design decisions, power budget, open items |
 | `Scale_MainPCB.PrjPcb` | Altium Designer 26 project. Open this one |
 | [Schematic](Schematic), [PCB](PCB), [Libraries](Libraries) | Altium source files |
