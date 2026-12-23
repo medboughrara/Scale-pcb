@@ -1,0 +1,25 @@
+----------------------------------------------------------------------------------------------------------------------------------
+NCDrill File Report For: Scale_MainPCB.PcbDoc   23/12/2026  02:43:05
+----------------------------------------------------------------------------------------------------------------------------------
+
+Layer Pair : Top Layer to Bottom Layer
+ASCII Plated RoundHoles File : Scale_MainPCB-RoundHoles-Plated.TXT
+ASCII Non-Plated RoundHoles File : Scale_MainPCB-RoundHoles-NonPlated.TXT
+ASCII Plated SlotHoles File : Scale_MainPCB-SlotHoles-Plated.TXT
+ASCII Non-Plated SlotHoles File : Scale_MainPCB-SlotHoles-NonPlated.TXT
+
+Tool       Hole Size               Hole Tolerance               Hole Type       Hole Count   Plated         Tool Travel
+----------------------------------------------------------------------------------------------------------------------------------
+T1      12mil (0.3mm)                                             Round             270       PTH        50.56inch (1284.28mm)
+T2      24mil (0.6mm)                                             Slot              4         PTH        1.50inch (38.17mm)
+T3      43mil (1.1mm)                                             Round             6         PTH        0.50inch (12.70mm)
+T4      51mil (1.3mm)                                             Round             8         PTH        1.03inch (26.20mm)
+T5      26mil (0.65mm)                                            Round             2         NPTH       0.23inch (5.78mm)
+T6      71mil (1.8mm)                                             Slot              2         NPTH       2.58inch (65.60mm)
+T7      94mil (2.4mm)                                             Round             1         NPTH       0.00inch (0.00mm)
+T8      126mil (3.2mm)                                            Round             4         NPTH       11.75inch (298.33mm)
+T9      138mil (3.5mm)                                            Round             2         NPTH       2.26inch (57.47mm)
+----------------------------------------------------------------------------------------------------------------------------------
+Totals                                                                              299
+
+Total Processing Time (hh:mm:ss) : 00:00:00

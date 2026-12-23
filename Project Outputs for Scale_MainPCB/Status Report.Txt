@@ -1,0 +1,10 @@
+Output: IPC-D-356 Netlist
+Type  : Test Points
+From  : PCB Document [Scale_MainPCB.PcbDoc]
+   Generated File[Assembly Testpoint Report for Scale_MainPCB.ipc]
+
+
+Files Generated   : 1
+Documents Printed : 0
+
+Finished Output Generation At 02:43:06 On 23/12/2026

@@ -1,0 +1,12 @@
+# Altium automatic backups, logs, previews
+History/
+__Previews/
+Project Logs for */
+*.PrjPcbStructure
+
+# Replaced exports: do not order boards from these
+superseded_*/
+
+# Local working notes and review copies
+_review/
+SESSION_NOTES.md

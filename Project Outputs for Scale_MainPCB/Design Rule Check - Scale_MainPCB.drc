@@ -1,0 +1,22 @@
+
+Warnings|Total|0
+Violations|Total|0
+
+Warnings|Total|0
+Rule Violations|Clearance Constraint (Gap=6mil) (All),(All)|0
+Rule Violations|Clearance Constraint (Gap=7.874mil) (InPolygon),(All)|0
+Rule Violations|Short-Circuit Constraint (Allowed=No) (All),(All)|0
+Rule Violations|Un-Routed Net Constraint ( (All) )|0
+Rule Violations|Modified Polygon (Allow modified: No), (Allow shelved: No)|0
+Rule Violations|Width Constraint (Min=6mil) (Max=80mil) (Preferred=7.874mil) (All)|0
+Rule Violations|Routing Topology Rule(Topology=Shortest) (All)|0
+Rule Violations|Hole Size Constraint (Min=7.874mil) (Max=200mil) (All)|0
+Rule Violations|Hole To Hole Clearance (Gap=10mil) (All),(All)|0
+Rule Violations|Minimum Solder Mask Sliver (Gap=3.5mil) (All),(All)|0
+Rule Violations|Silk To Solder Mask (Clearance=3.9mil) (IsPad),(All)|0
+Rule Violations|Silk to Silk (Clearance=3.9mil) (All),(All)|0
+Rule Violations|Net Antennae (Tolerance=0mil) (All)|0
+Rule Violations|Board Clearance Constraint (Gap=0mil) (All)|0
+Rule Violations|Height Constraint (Min=0mil) (Max=1000mil) (Prefered=500mil) (All)|0
+
+Rule Violations|Total|0

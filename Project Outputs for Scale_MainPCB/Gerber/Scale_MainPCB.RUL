@@ -1,0 +1,8 @@
+DRC Rules Export File for PCB: F:\scale_pcb\PCB\Scale_MainPCB.PcbDoc
+RuleKind=SolderMaskExpansion|RuleName=SolderMaskExpansion_1|Scope=Board|Minimum=0.00
+RuleKind=Clearance|RuleName=Clearance_Polygons|Scope=Board|Minimum=7.87
+RuleKind=SolderMaskExpansion|RuleName=SolderMask_Vias_Tented|Scope=Board|Minimum=0.00
+RuleKind=SolderMaskExpansion|RuleName=SolderMaskExpansion|Scope=Board|Minimum=1.97
+RuleKind=Width|RuleName=Width|Scope=Board|Minimum=6.00
+RuleKind=Clearance|RuleName=Clearance|Scope=Board|Minimum=6.00
+RuleKind=ShortCircuit|RuleName=ShortCircuit|Scope=Board|Allowed=0
